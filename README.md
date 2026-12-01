@@ -15,8 +15,15 @@ Prints a verse from the Dhammapada, at random or by number, in English
 This tap only packages it. The program is
 [display-dhammapada](https://gitlab.com/bodhi.zazen/display-dhammapada) by
 Bodhi Zazen, GPL-3.0-or-later, originally written by Richard Cepas; the
-translations are in the public domain. The formula installs upstream's 2.0
-release with its file paths pointed at Homebrew's.
+translators' terms are in `display-dhammapada about`. The formula installs
+upstream's 2.0 release with its file paths pointed at Homebrew's.
+
+Two small differences from upstream, both proposed there:
+
+- `-q` omits the translator credit printed after each verse
+  (`display-dhammapada -q`, `display-dhammapada -q 100`).
+- The credit on the Richards translation reads "John Richards", not
+  "John Richard".
 
 ## Updating a formula
 
