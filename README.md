@@ -1,18 +1,28 @@
 # 4n3w Tap
 
-## How do I install these formulae?
+Homebrew formulae for things Homebrew itself doesn't carry.
 
-`brew install 4n3w/tap/<formula>`
+## Formulae
 
-Or `brew tap 4n3w/tap` and then `brew install <formula>`.
+### display-dhammapada
 
-Or, in a `brew bundle` `Brewfile`:
+    brew install 4n3w/tap/display-dhammapada
 
-```ruby
-tap "4n3w/tap"
-brew "<formula>"
-```
+Prints a verse from the Dhammapada, at random or by number, in English
+(John Richards or F. Max Muller), German (Karl Eugen Neumann) or Polish
+(Zbigniew Becker).
 
-## Documentation
+This tap only packages it. The program is
+[display-dhammapada](https://gitlab.com/bodhi.zazen/display-dhammapada) by
+Bodhi Zazen, GPL-3.0-or-later, originally written by Richard Cepas; the
+translations are in the public domain. The formula installs upstream's 2.0
+release with its file paths pointed at Homebrew's.
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+## Updating a formula
+
+When upstream publishes a new tarball, change `url` and `sha256` in
+`Formula/display-dhammapada.rb`, then check it:
+
+    brew reinstall 4n3w/tap/display-dhammapada
+    brew test 4n3w/tap/display-dhammapada
+    brew audit --strict 4n3w/tap/display-dhammapada
